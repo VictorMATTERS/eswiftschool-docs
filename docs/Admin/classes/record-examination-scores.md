@@ -59,6 +59,6 @@ This approval workflow ensures accuracy and quality control before results are r
 
 - Results must be published before they become accessible in the **Academics tab** of a student’s profile or in secondary locations such as the **Parents’ Dashboard**.  
 
-📖 To learn more about publishing results, see: [Publishing Results](/docs/admin/classes/publishing-results)
+📖 To learn more about publishing results, see: [Publishing Results](/docs/admin/classes/publish-results)
 
 ---
